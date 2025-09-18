@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saikiran Pirisingula - Personal Portfolio</title>
+    <style>
+        /* General Body Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            margin: 0.5rem 0 0;
+            font-size: 1.2rem;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 2rem 1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            border-bottom: 1px solid #ddd;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        /* About Section */
+        #about img {
+            display: block;
+            width: 180px;
+            height: 200px;
+            border-radius: 20%;
+            margin: 0 auto 1rem;
+        }
+        #about p {
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        /* Skills Section */
+        #skills ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+        #skills li {
+            background-color: #333;
+            color: #fff;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+        }
+
+        /* Projects Section */
+        .project {
+            margin-bottom: 2rem;
+            text-align: center;
+            border: 1px solid #ddd;
+            padding: 1.5rem;
+            border-radius: 8px;
+            background-color: #fff;
+        }
+        .project img {
+            max-width: 100%;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+        }
+        .project h3 {
+            margin-top: 0;
+        }
+        .project h3 a {
+            text-decoration: none;
+            color: #333;
+        }
+        .project h3 a:hover {
+            text-decoration: underline;
+        }
+
+        /* Resume Section */
+        #resume a {
+            display: block;
+            width: 200px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 1rem;
+            background-color: #333;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        #resume a:hover {
+            background-color: #555;
+        }
+
+        /* Contact Section */
+        #contact p {
+            text-align: center;
+        }
+
+        /* Footer Styles */
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            background-color: #333;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Saikiran Pirisingula</h1>
+        <p>Software Developer & Machine Learning Enthusiast</p>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="saiphoto.jpg" alt="A photo of Saikiran Pirisingula">
+        <p>
+            I am a dedicated and passionate Bachelor of Technology student at Jawaharlal Nehru Technological University, expecting to graduate in June 2025. As a researcher, I design and develop scalable web applications using Java, Node.js, and modern JavaScript frameworks, while also focusing on performance and security. I enjoy leveraging my skills in data science and machine learning to build intelligent, data-driven solutions.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Java</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>SQL</li>
+            <li>React.js</li>
+            <li>Node.js</li>
+            <li>REST APIs</li>
+            <li>MySQL</li>
+            <li>Git & GitHub</li>
+            <li>Machine Learning</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <img src="https://via.placeholder.com/800x400?text=Appointment+Booking+System" alt="Online Appointment Booking System Project">
+            <h3>Online Appointment Booking System</h3>
+            <p>A full-stack application using Node.js, Express.js, and MySQL with secure JWT authentication. Developed RESTful APIs for user management and appointment scheduling, integrated with a React frontend.</p>
+        </div>
+        <div class="project">
+            <img src="https://via.placeholder.com/800x400?text=Loan+Approval+Prediction" alt="Loan Approval Prediction Project">
+            <h3><a href="https://github.com/Saikiran1250/loan-approval-prediction" target="_blank">Loan Approval Prediction using Machine Learning</a></h3>
+            <p>Built a model to predict loan approval using applicant data. Applied classification algorithms like Logistic Regression and Random Forest, and evaluated models using accuracy and ROC curves. Developed in Python with Pandas and Scikit-learn.</p>
+        </div>
+        <div class="project">
+            <img src="https://via.placeholder.com/800x400?text=Leave+Management+System" alt="Leave Management System Project">
+            <h3>Leave Management System</h3>
+            <p>Developed a system using Node.js and MySQL to handle employee leave applications and manager approvals. Implemented RESTful APIs for authentication, submission, and status tracking.</p>
+        </div>
+    </section>
+
+    <section id="resume">
+        <h2>Resume</h2>
+        <a href="Saikiran_resume_1250.docx" download>Download My Resume</a>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: pirisingulasaikiran122@gmail.com</p>
+        <p>Phone: 8688139167</p>
+        <p><a href="https://github.com/Saikiran1250" target="_blank">github.com/Saikiran1250</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Saikiran Pirisingula. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
